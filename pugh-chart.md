@@ -1,12 +1,13 @@
 # pugh chart table
 |sl.no|criteria|rating|concept 1|concept 2|concept 3|concept 4|
 |-----|--------|-------|---------|---------|--------|----------|
-|1|
-|2|
-|3|
-|4|
-|5|
-|6|
-|7|
-|8|
-|9|
+|1|aesthetics||||||
+|2|cost||
+|3|Installation||
+|4|Safety||
+|5|Ease of use||
+|6|Maintenance||
+|7|Space||
+|8|+Score||
+|9|-Score||
+|10|Total||
