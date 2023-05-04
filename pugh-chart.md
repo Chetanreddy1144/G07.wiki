@@ -1,7 +1,8 @@
 # pugh chart table
 |sl.no|criteria|rating|concept 1|concept 2|concept 3|concept 4|
 |-----|--------|-------|---------|---------|--------|----------|
-|1|aesthetics||||||
+|0|||||||
+|1|aesthetics||
 |2|cost||
 |3|Installation||
 |4|Safety||
